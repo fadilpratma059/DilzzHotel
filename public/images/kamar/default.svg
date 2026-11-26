@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title">
+  <title id="title">Foto kamar belum tersedia</title>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#edf2ed"/>
+      <stop offset="1" stop-color="#d5e0d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#background)"/>
+  <rect x="150" y="105" width="900" height="420" rx="20" fill="#f8faf7"/>
+  <rect x="198" y="153" width="345" height="250" rx="12" fill="#cfddd1"/>
+  <path d="M200 370h680a75 75 0 0 1 75 75v80H200z" fill="#315d4a"/>
+  <path d="M260 300a70 70 0 1 1 140 0v70H260z" fill="#fff"/>
+  <rect x="198" y="525" width="70" height="50" rx="8" fill="#20342c"/>
+  <rect x="885" y="525" width="70" height="50" rx="8" fill="#20342c"/>
+  <path d="M120 596h960" stroke="#91ae9a" stroke-linecap="round" stroke-width="14"/>
+  <text x="600" y="660" fill="#315d4a" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Foto kamar belum tersedia</text>
+</svg>
